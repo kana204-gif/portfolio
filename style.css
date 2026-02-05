@@ -1,0 +1,107 @@
+/* 全体の設定：フォントを明朝体（Serif）寄りに */
+body {
+    background-color: #fdfaf7; /* より明るいアイボリー */
+    color: #333;
+    font-family: "Times New Roman", "Yu Mincho", "游明朝", serif;
+    line-height: 2.0; /* 行間をさらに広げて優雅に */
+    margin: 0;
+}
+
+/* ヘッダー：境界線を消して「空間」で見せる */
+header {
+    padding: 100px 0 40px; /* 上に大きな余白 */
+    text-align: center;
+}
+
+header h1 a {
+    text-decoration: none;
+    color: #a68b5b; /* 上品なシャンパンゴールド */
+    font-size: 2.2rem;
+    letter-spacing: 0.2em; /* 文字の間隔を大胆に広げる */
+    font-weight: 300;
+    text-transform: uppercase; /* 英字なら大文字に */
+}
+
+/* ナビゲーション：細い線で挟んで繊細に */
+nav {
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 60px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 15px 0;
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #666;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    padding: 0 20px; /* 上下は0、左右に20pxの隙間 */
+    display: inline-block; /* 余白を正しく反映させるために必要 */
+}
+
+nav a:hover {
+    color: #a68b5b; /* 触れるとゴールドに */
+}
+
+/* メインレイアウト：中央に寄せて雑誌風に */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 記事カード：影を消して「ライン」と「余白」で魅せる */
+article {
+    background: transparent; /* 背景を透かす */
+    padding: 40px 0;
+    margin-bottom: 60px;
+    border-bottom: 1px solid #f0f0f0; /* 下線のみで区切る */
+}
+
+article h3 {
+    font-size: 1.6rem;
+    color: #222;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+article time {
+    font-size: 0.8rem;
+    color: #999;
+    display: block;
+    margin-bottom: 15px;
+    letter-spacing: 0.1em;
+}
+
+/* リードモア：細い枠線で囲む */
+article a {
+    display: inline-block;
+    padding: 8px 25px;
+    border: 1px solid #a68b5b;
+    color: #a68b5b;
+    text-decoration: none;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+article a:hover {
+    background: #a68b5b;
+    color: #fff;
+}
+
+/* フッター */
+footer {
+    text-align: center;
+    padding: 80px 0 40px;
+    font-size: 0.7rem;
+    color: #bbb;
+    letter-spacing: 0.1em;
+}

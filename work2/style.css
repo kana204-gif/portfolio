@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Helvetica Neue", Arial, "Hiragino Sans", "Meiryo", sans-serif;
+    color: #444;
+    background-color: #fffaf5; 
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background-color: #fff;
+    padding: 15px 0;
+}
+
+.header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #ff8c00; 
+    margin: 0;
+}
+
+.header-contact {
+    text-align: right;
+}
+
+.header-contact p { margin: 0; font-size: 0.8rem; }
+.tel { font-size: 1.4rem; font-weight: bold; color: #ff8c00; }
+
+nav {
+    background-color: #333;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0; padding: 0;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 30px;
+    display: block;
+    font-weight: bold;
+}
+
+.hero {
+    background-color: #ffcc80; /* 画像がない場合の背景色 */
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    text-shadow: 1px 1px 10px rgba(0,0,0,0.2);
+}
+
+.hero h2 { font-size: 2.5rem; margin-bottom: 10px; }
+
+.point-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+
+
+.point-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    border-bottom: 5px solid #ff8c00;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #ff8c00;
+    margin: 60px 0 30px;
+}
+
+h4 { color: #ff8c00; font-size: 1.2rem; margin-top: 0; }
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 40px 0;
+    margin-top: 80px;
+}
+
+@media (max-width: 768px) {
+    .header-inner { flex-direction: column; gap: 10px; }
+    .hero h2 { font-size: 1.5rem; }
+    nav ul { flex-direction: column; text-align: center; }
+}

@@ -1,0 +1,123 @@
+/* 全体のベース設定 */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+    color: #333;
+    background-color: #f8fbff; /* 非常に薄い水色で清潔感を */
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ヘッダー */
+header {
+    background-color: #fff;
+    padding: 20px 0;
+    border-bottom: 3px solid #0056b3; /* 濃い青で信頼感を */
+}
+
+.header-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #0056b3;
+    font-size: 1.5rem;
+}
+
+.tel {
+    font-weight: bold;
+    color: #d9534f; /* 電話番号は少し目立つ色に */
+}
+
+/* ナビゲーション */
+nav {
+    background-color: #0056b3;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    padding: 15px 25px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+nav a:hover {
+    background-color: #004494;
+}
+
+/* メインセクション */
+section {
+    background: #fff;
+    padding: 40px;
+    margin: 30px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+h3 {
+    border-left: 5px solid #0056b3;
+    padding-left: 15px;
+    margin-bottom: 25px;
+    color: #0056b3;
+}
+
+/* 診療時間テーブル */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+th, td {
+    border: 1px solid #e0e7f0;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #f0f7ff;
+    color: #0056b3;
+}
+
+.note {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+/* フッター */
+footer {
+    text-align: center;
+    padding: 40px 0;
+    color: #999;
+    font-size: 0.8rem;
+}
+
+/* スマホ対応 */
+@media (max-width: 768px) {
+    .header-inner { flex-direction: column; text-align: center; }
+    nav ul { flex-direction: column; }
+    nav a { border-bottom: 1px solid #004494; }
+    section { padding: 20px; }
+    table { font-size: 0.8rem; }
+}
